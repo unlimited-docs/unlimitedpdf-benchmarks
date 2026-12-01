@@ -8,7 +8,7 @@
     See docs/library-licenses.md before changing or adding a version.
   -->
   <ItemGroup Label="Benchmarked PDF libraries">
-    <PackageVersion Include="UnlimitedPDF" Version="1.1.0" />
+    <PackageVersion Include="UnlimitedPDF" Version="1.2.0" />
     <!-- 6.5.0 and later are AGPL-3.0-only; 6.2.4 is the last MIT release. -->
     <PackageVersion Include="PDFsharp" Version="6.2.4" />
     <PackageVersion Include="PDFsharp-MigraDoc" Version="6.2.4" />
