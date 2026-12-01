@@ -79,9 +79,9 @@
       },
       "UnlimitedPDF": {
         "type": "Direct",
-        "requested": "[1.1.0, )",
-        "resolved": "1.1.0",
-        "contentHash": "CiyyIH0FWraxf94y/zDayPd0lrxA2PNpBVFuOtVFl/Ok1kItukr8Bcgo2hbcOghjPSjMTdFBaA6i3rB9fznbHQ==",
+        "requested": "[1.2.0, )",
+        "resolved": "1.2.0",
+        "contentHash": "PQRZTqGLZZbjSi6tc/5aY7BXztMTMbT1+oADXl9KzfzO24Mfnju5x/ZooI3uJkDyHehzWkSgewuuw91+I/2ohA==",
         "dependencies": {
           "Microsoft.AspNetCore.Components.Web": "10.0.0"
         }
